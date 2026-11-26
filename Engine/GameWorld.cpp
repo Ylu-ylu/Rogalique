@@ -3,6 +3,11 @@
 
 namespace XYZEngine
 {
+// Colliders unregister from physics as the world's objects are destroyed.
+GameWorld::GameWorld() : physics(*PhysicsSystem::Instance())
+{
+}
+
 // Gets the singleton instance of GameWorld
 GameWorld *GameWorld::Instance()
 {
@@ -23,11 +28,11 @@ void GameWorld::Update(float deltaTime)
 void GameWorld::FixedUpdate(float deltaTime)
 {
     fixedCounter += deltaTime;
-    const float fixedStep = PhysicsSystem::Instance()->GetFixedDeltaTime();
+    const float fixedStep = physics.GetFixedDeltaTime();
     while (fixedCounter >= fixedStep)
     {
         fixedCounter -= fixedStep;
-        PhysicsSystem::Instance()->Update();
+        physics.Update();
     }
 }
 // Renders all game objects to the screen
@@ -50,9 +55,9 @@ void GameWorld::LateUpdate()
         action();
     }
 
-    for (int i = markedToDestroyGameObjects.size() - 1; i >= 0; i--)
+    while (!markedToDestroyGameObjects.empty())
     {
-        DestroyGameObjectImmediate(markedToDestroyGameObjects[i]);
+        DestroyGameObjectImmediate(markedToDestroyGameObjects.back());
     }
 }
 
@@ -68,17 +73,19 @@ void GameWorld::EnqueueLateAction(std::function<void()> action)
 // Returns a pointer to the created object
 GameObject *GameWorld::CreateGameObject()
 {
-    GameObject *newGameObject = new GameObject();
-    gameObjects.push_back(newGameObject);
-    return newGameObject;
+    auto newGameObject = std::make_unique<GameObject>();
+    GameObject *gameObject = newGameObject.get();
+    gameObjects.push_back(std::move(newGameObject));
+    return gameObject;
 }
 // Creates a new game object with the specified name and adds it to the world
 // Returns a pointer to the created object
 GameObject *GameWorld::CreateGameObject(std::string name)
 {
-    GameObject *newGameObject = new GameObject(name);
-    gameObjects.push_back(newGameObject);
-    return newGameObject;
+    auto newGameObject = std::make_unique<GameObject>(std::move(name));
+    GameObject *gameObject = newGameObject.get();
+    gameObjects.push_back(std::move(newGameObject));
+    return gameObject;
 }
 // Marks a game object for destruction (will be removed in LateUpdate)
 // This is a safe deletion method since it doesn't break iterators during loops
@@ -86,24 +93,11 @@ void GameWorld::DestroyGameObject(GameObject *gameObject)
 {
     markedToDestroyGameObjects.push_back(gameObject);
 }
-// Clears the entire world: removes all root objects (those without a parent)
-// Child objects are removed along with their parents
-// Also resets the counter for physics
+// The world owns both root objects and their children.
 void GameWorld::Clear()
 {
-    for (int i = gameObjects.size() - 1; i >= 0; i--)
-    {
-        if (gameObjects[i] == nullptr)
-        {
-            continue;
-        }
-
-        if (gameObjects[i]->GetComponent<TransformComponent>()->GetParent() == nullptr)
-        {
-            DestroyGameObjectImmediate(gameObjects[i]);
-        }
-    }
-
+    markedToDestroyGameObjects.clear();
+    gameObjects.clear();
     fixedCounter = 0.f;
 }
 
@@ -124,30 +118,24 @@ void GameWorld::Print() const
     }
 }
 
-// Immediately removes a game object and all of its children
-// Detaches the object from parent, removes from gameObjects and markedToDestroyGameObjects arrays,
-// then recursively deletes all descendants
+// Remove descendants before their parent, disposing of duplicate pending removals.
 void GameWorld::DestroyGameObjectImmediate(GameObject *gameObject)
 {
+    while (!gameObject->children.empty())
+    {
+        DestroyGameObjectImmediate(gameObject->children.back());
+    }
+
     auto parent = gameObject->GetComponent<TransformComponent>()->GetParent();
     if (parent != nullptr)
     {
         parent->GetGameObject()->RemoveChild(gameObject);
     }
 
-    for (auto transform : gameObject->GetComponentsInChildren<TransformComponent>())
-    {
-        GameObject *gameObjectToDelete = transform->GetGameObject();
-
-        gameObjects.erase(
-            std::remove_if(gameObjects.begin(), gameObjects.end(), [gameObjectToDelete](GameObject *obj) { return obj == gameObjectToDelete; }),
-            gameObjects.end());
-        markedToDestroyGameObjects.erase(std::remove_if(markedToDestroyGameObjects.begin(),
-                                                        markedToDestroyGameObjects.end(),
-                                                        [gameObjectToDelete](GameObject *obj) { return obj == gameObjectToDelete; }),
-                                         markedToDestroyGameObjects.end());
-
-        delete gameObjectToDelete;
-    }
+    markedToDestroyGameObjects.erase(std::remove(markedToDestroyGameObjects.begin(), markedToDestroyGameObjects.end(), gameObject),
+                                     markedToDestroyGameObjects.end());
+    gameObjects.erase(std::remove_if(gameObjects.begin(), gameObjects.end(),
+                                     [gameObject](const auto &owned) { return owned.get() == gameObject; }),
+                      gameObjects.end());
 }
 } // namespace XYZEngine

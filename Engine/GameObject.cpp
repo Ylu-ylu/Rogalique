@@ -18,16 +18,7 @@ GameObject::GameObject(std::string newName)
     AddComponent<TransformComponent>();
 }
 
-// Destructor: deletes all components and clears component and children lists
-GameObject::~GameObject()
-{
-    for (auto component : components)
-    {
-        delete component;
-    }
-    components.clear();
-    children.clear();
-}
+GameObject::~GameObject() = default;
 
 // Gets the name of the GameObject
 std::string GameObject::GetName() const
@@ -42,7 +33,7 @@ void GameObject::Print(int depth) const
     std::cout << std::string(depth * 2, ' ') << GetName() << std::endl;
     for (auto &component : components)
     {
-        std::cout << std::string(depth * 2, ' ') << "::" << component << std::endl;
+        std::cout << std::string(depth * 2, ' ') << "::" << component.get() << std::endl;
     }
 
     for (GameObject *child : children)

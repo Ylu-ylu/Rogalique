@@ -1,6 +1,7 @@
 #include "pch.h"
 #include "FollowComponent.h"
 #include <iostream>
+#include <stdexcept>
 
 namespace XYZEngine
 {
@@ -10,9 +11,7 @@ FollowComponent::FollowComponent(GameObject *gameObject) : Component(gameObject)
     transform = gameObject->GetComponent<TransformComponent>();
     if (transform == nullptr)
     {
-        std::cout << "FollowComponent requires a TransformComponent." << std::endl;
-        gameObject->RemoveComponent(this);
-        return;
+        throw std::logic_error("FollowComponent requires a TransformComponent.");
     }
 
     attackSound = gameObject->AddComponent<AudioComponent>();

@@ -1,25 +1,46 @@
 ﻿#include <SFML/Graphics.hpp>
 #include "DeveloperLevel.h"
 #include "Engine.h"
+#include "GameWorld.h"
 #include "ResourceSystem.h"
 #include "Logger.h"
 #include <SFML/Audio/SoundBuffer.hpp>
+#include <memory>
 // #include <windows.h>
 
 using namespace XYZRoguelike;
+
+namespace
+{
+struct GameSessionCleanup
+{
+    XYZEngine::GameWorld &world;
+    XYZEngine::ResourceSystem &resources;
+    XYZEngine::RenderSystem &renderer;
+
+    ~GameSessionCleanup()
+    {
+        world.Clear();
+        resources.Clear();
+        renderer.SetMainWindow(nullptr);
+    }
+};
+}
 
 int main()
 {
     try
     {
         // Create main window
-        auto *window = new sf::RenderWindow(sf::VideoMode(1280, 720), "XYZRoguelike");
-        if (window == nullptr)
+        auto window = std::make_unique<sf::RenderWindow>(sf::VideoMode(1280, 720), "XYZRoguelike");
+        if (!window->isOpen())
         {
-            LOG_ERROR("Failed to allocate main window");
-            throw std::runtime_error("Window allocation failed");
-        }  
-        XYZEngine::RenderSystem::Instance()->SetMainWindow(window);
+            throw std::runtime_error("Failed to open main window");
+        }
+
+        auto &renderer = *XYZEngine::RenderSystem::Instance();
+        const GameSessionCleanup cleanup{*XYZEngine::GameWorld::Instance(), *XYZEngine::ResourceSystem::Instance(), renderer};
+        renderer.SetMainWindow(window.get());
 
         // Pre-check resource files (warn if missing before attempting to load)
         auto warnIfMissing = [](const std::string &path) {
@@ -96,12 +117,7 @@ int main()
 
         //Create level
         LOG_INFO("Initializing DeveloperLevel");
-        auto developerLevel = std::make_shared<DeveloperLevel>();
-        if (developerLevel == nullptr)
-        {
-            LOG_ERROR("Failed to create DeveloperLevel instance");
-            throw std::runtime_error("DeveloperLevel allocation failed");
-        }
+        auto developerLevel = std::make_unique<DeveloperLevel>();
         developerLevel->Start();
 
         LOG_INFO("Starting engine run");

@@ -1,6 +1,8 @@
 #include "pch.h"
 #include "PhysicsSystem.h"
 
+#include <memory>
+
 namespace XYZEngine
 {
 PhysicsSystem *PhysicsSystem::Instance()
@@ -44,8 +46,8 @@ void PhysicsSystem::Update()
                     if (triggersEnteredPair.find(colliders[i]) == triggersEnteredPair.end() &&
                         triggersEnteredPair.find(colliders[j]) == triggersEnteredPair.end())
                     {
-                        auto trigger = new Trigger(colliders[i], colliders[j]);
-                         colliders[i]->OnTriggerEnter(*trigger);
+                        auto trigger = std::make_unique<Trigger>(colliders[i], colliders[j]);
+                        colliders[i]->OnTriggerEnter(*trigger);
                         colliders[j]->OnTriggerEnter(*trigger);
 
                         triggersEnteredPair.emplace(colliders[i], colliders[j]);
@@ -77,7 +79,7 @@ void PhysicsSystem::Update()
                         aTransform->MoveBy({direction * intersectionWidth, 0.f});
                     }
 
-                    auto collision = new Collision(colliders[i], colliders[j], intersection);
+                    auto collision = std::make_unique<Collision>(colliders[i], colliders[j], intersection);
                     colliders[i]->OnCollision(*collision);
                     colliders[j]->OnCollision(*collision);
                 }
@@ -91,7 +93,7 @@ void PhysicsSystem::Update()
         ++nextTriggeredPair;
         if (!triggeredPair->first->bounds.intersects(triggeredPair->second->bounds))
         {
-            auto trigger = new Trigger(triggeredPair->first, triggeredPair->second);
+            auto trigger = std::make_unique<Trigger>(triggeredPair->first, triggeredPair->second);
             triggeredPair->first->OnTriggerExit(*trigger);
             triggeredPair->second->OnTriggerExit(*trigger);
 

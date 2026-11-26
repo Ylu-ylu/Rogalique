@@ -11,7 +11,7 @@ class SpriteRendererComponent : public Component
 {
   public:
     SpriteRendererComponent(GameObject *gameObject);
-    ~SpriteRendererComponent();
+    ~SpriteRendererComponent() override = default;
 
     void Update(float deltaTime) override;
     void Render() override;
@@ -26,7 +26,7 @@ class SpriteRendererComponent : public Component
 
   private:
     Vector2Df scale;
-    sf::Sprite *sprite;
+    std::unique_ptr<sf::Sprite> sprite;
     TransformComponent *transform;
 
     bool isFlipX = false;

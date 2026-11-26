@@ -1,5 +1,6 @@
 #include "pch.h"
 #include "MovementComponent.h"
+#include <stdexcept>
 
 namespace XYZEngine
 {
@@ -10,8 +11,7 @@ MovementComponent::MovementComponent(GameObject *gameObject) : Component(gameObj
 
     if (input == nullptr)
     {
-        std::cout << "Need input component for movement" << std::endl;
-        gameObject->RemoveComponent(this);
+        throw std::logic_error("MovementComponent requires an InputComponent.");
     }
 }
 

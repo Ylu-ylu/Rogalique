@@ -1,4 +1,4 @@
-#include "BossAbilitiesComponent.h"
+ #include "BossAbilitiesComponent.h"
 #include "../Engine/GameObject.h"
 #include "../Engine/RenderSystem.h"
 #include "../Engine/Logger.h"

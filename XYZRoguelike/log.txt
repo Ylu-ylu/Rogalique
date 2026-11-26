@@ -221141,3 +221141,4196 @@
 [INFO] Move forward
 [INFO] Move forward
 [INFO] Game exiting
+[INFO] Program was started!
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 40.000000
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 30.000000
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Move forward
+[INFO] Player attack started
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Took 10.000000 damage, Current health: 70.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 20.000000
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 10.000000
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Boss AOE telegraph started
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Player attack started
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 45.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 11.200000 damage, Current health: 98.800003, Current armor: 0.000000
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 60.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 35.000000
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Player attack hit 3 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 88.800003, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 25.000000
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Player attack hit 3 enemies
+[INFO] Player attack started
+[INFO] Took 11.200000 damage, Current health: 77.600006, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 40.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 15.000000
+[INFO] Took 10.000000 damage, Current health: 70.000000, Current armor: 0.000000
+[INFO] Player attack hit 3 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 30.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 5.000000
+[INFO] Took 10.000000 damage, Current health: 60.000000, Current armor: 0.000000
+[INFO] Player attack hit 3 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 20.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 110.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Player attack hit 3 enemies
+[INFO] Player attack started
+[INFO] Took 11.200000 damage, Current health: 66.400009, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 10.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 40.000000, Current armor: 0.000000
+[INFO] Player attack hit 3 enemies
+[INFO] Healed 25.000000 amount, Current health: 91.400009
+[INFO] Health potion used. Left: 4
+[INFO] Healed 8.599991 amount, Current health: 100.000000
+[INFO] Repaired 16.400009 armor, Current armor: 16.400009
+[INFO] Health potion used. Left: 3
+[INFO] Healed 0.000000 amount, Current health: 100.000000
+[INFO] Repaired 25.000000 armor, Current armor: 41.400009
+[INFO] Health potion used. Left: 2
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 30.200008
+[INFO] Healed 0.000000 amount, Current health: 100.000000
+[INFO] Repaired 25.000000 armor, Current armor: 50.000000
+[INFO] Health potion used. Left: 1
+[INFO] Already at full HP and Armor
+[INFO] Already at full HP and Armor
+[INFO] Already at full HP and Armor
+[INFO] Already at full HP and Armor
+[INFO] Player attack started
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 38.799999
+[INFO] Took 10.000000 damage, Current health: 0.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 30.000000, Current armor: 0.000000
+[INFO] Player attack hit 3 enemies
+[INFO] Creeper_0 died
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 28.799999
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 20.000000, Current armor: 0.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 70.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 10.000000, Current armor: 0.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 17.599998
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 60.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 0.000000, Current armor: 0.000000
+[INFO] Player attack hit 2 enemies
+[INFO] ai_0 died
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 40.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 6.399999
+[INFO] Boss AOE telegraph started
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 30.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Player attack started
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Player attack missed: no enemy in range
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Player attack started
+[INFO] Player attack missed: no enemy in range
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Player attack started
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Player attack missed: no enemy in range
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 7.399999
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Player attack started
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 8.399999
+[INFO] Player attack missed: no enemy in range
+[INFO] Repaired 1.000000 armor, Current armor: 9.399999
+[INFO] Repaired 1.000000 armor, Current armor: 10.399999
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 11.399999
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 12.399999
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 13.399999
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 14.399999
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 15.399999
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 16.399998
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 17.399998
+[INFO] Repaired 1.000000 armor, Current armor: 18.399998
+[INFO] Repaired 1.000000 armor, Current armor: 19.399998
+[INFO] Repaired 1.000000 armor, Current armor: 20.399998
+[INFO] Repaired 1.000000 armor, Current armor: 21.399998
+[INFO] Repaired 1.000000 armor, Current armor: 22.399998
+[INFO] Repaired 1.000000 armor, Current armor: 23.399998
+[INFO] Repaired 1.000000 armor, Current armor: 24.399998
+[INFO] Repaired 1.000000 armor, Current armor: 25.399998
+[INFO] Repaired 1.000000 armor, Current armor: 26.399998
+[INFO] Repaired 1.000000 armor, Current armor: 27.399998
+[INFO] Repaired 1.000000 armor, Current armor: 28.399998
+[INFO] Repaired 1.000000 armor, Current armor: 29.399998
+[INFO] Repaired 1.000000 armor, Current armor: 30.399998
+[INFO] Repaired 1.000000 armor, Current armor: 31.399998
+[INFO] Repaired 1.000000 armor, Current armor: 32.399998
+[INFO] Repaired 1.000000 armor, Current armor: 33.399998
+[INFO] Boss AOE telegraph started
+[INFO] Repaired 1.000000 armor, Current armor: 34.399998
+[INFO] Repaired 1.000000 armor, Current armor: 35.399998
+[INFO] Repaired 1.000000 armor, Current armor: 36.399998
+[INFO] Repaired 1.000000 armor, Current armor: 37.399998
+[INFO] Repaired 1.000000 armor, Current armor: 38.399998
+[INFO] Repaired 1.000000 armor, Current armor: 39.399998
+[INFO] Repaired 1.000000 armor, Current armor: 40.399998
+[INFO] Repaired 1.000000 armor, Current armor: 41.399998
+[INFO] Repaired 1.000000 armor, Current armor: 42.399998
+[INFO] Repaired 1.000000 armor, Current armor: 43.399998
+[INFO] Repaired 1.000000 armor, Current armor: 44.399998
+[INFO] Repaired 1.000000 armor, Current armor: 45.399998
+[INFO] Repaired 1.000000 armor, Current armor: 46.399998
+[INFO] Repaired 1.000000 armor, Current armor: 47.399998
+[INFO] Repaired 1.000000 armor, Current armor: 48.399998
+[INFO] Repaired 1.000000 armor, Current armor: 49.399998
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 38.199997
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Boss AOE telegraph started
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Took 15.000000 damage, Current health: 100.000000, Current armor: 23.199997
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 140.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 130.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 100.000000, Current armor: 8.199997
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 120.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 110.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 100.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 15.000000 damage, Current health: 93.199997, Current armor: 0.000000
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 90.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 80.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 70.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 15.000000 damage, Current health: 78.199997, Current armor: 0.000000
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 60.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Boss AOE telegraph started
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 50.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 63.199997, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 40.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 25.000000 damage, Current health: 38.199997, Current armor: 0.000000
+[INFO] Boss AOE hit the player
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 30.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 20.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 23.199997, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 10.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Player attack missed: no enemy in range
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Healed 25.000000 amount, Current health: 48.199997
+[INFO] Health potion used. Left: 0
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Rage potion used. Left: 4
+[INFO] Boss AOE telegraph started
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Rage potion refreshed. Left: 3
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Took 15.000000 damage, Current health: 33.199997, Current armor: 0.000000
+[INFO] Rage potion refreshed. Left: 2
+[INFO] Rage potion refreshed. Left: 1
+[INFO] Took 25.000000 damage, Current health: 8.199997, Current armor: 0.000000
+[INFO] Boss AOE hit the player
+[INFO] Rage potion refreshed. Left: 0
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Took 15.000000 damage, Current health: 0.000000, Current armor: 0.000000
+[INFO] Player lost life. Lives left: 2
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Rage potion expired
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Boss AOE telegraph started
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Healed 1.000000 amount, Current health: 100.000000
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Healed 1.000000 amount, Current health: 100.000000
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Boss AOE telegraph started
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Took 12.000000 damage, Current health: 100.000000, Current armor: 38.000000
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Took 12.000000 damage, Current health: 100.000000, Current armor: 26.000000
+[INFO] Took 12.000000 damage, Current health: 100.000000, Current armor: 14.000000
+[INFO] Took 12.000000 damage, Current health: 100.000000, Current armor: 2.000000
+[INFO] Game exiting
+[INFO] Program was started!
+[INFO] Already at full HP and Armor
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Boss AOE telegraph started
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Player attack started
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 38.799999
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 45.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Repaired 1.000000 armor, Current armor: 39.799999
+[INFO] Player attack started
+[INFO] Repaired 1.000000 armor, Current armor: 40.799999
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 35.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Repaired 1.000000 armor, Current armor: 41.799999
+[INFO] Player attack started
+[INFO] Repaired 1.000000 armor, Current armor: 42.799999
+[INFO] Repaired 1.000000 armor, Current armor: 43.799999
+[INFO] Repaired 1.000000 armor, Current armor: 44.799999
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 25.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Repaired 1.000000 armor, Current armor: 45.799999
+[INFO] Repaired 1.000000 armor, Current armor: 46.799999
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 35.599998
+[INFO] Repaired 1.000000 armor, Current armor: 36.599998
+[INFO] Player attack started
+[INFO] Repaired 1.000000 armor, Current armor: 37.599998
+[INFO] Repaired 1.000000 armor, Current armor: 38.599998
+[INFO] Took 10.000000 damage, Current health: 70.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 15.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Repaired 1.000000 armor, Current armor: 39.599998
+[INFO] Repaired 1.000000 armor, Current armor: 40.599998
+[INFO] Repaired 1.000000 armor, Current armor: 41.599998
+[INFO] Repaired 1.000000 armor, Current armor: 42.599998
+[INFO] Player attack started
+[INFO] Repaired 1.000000 armor, Current armor: 43.599998
+[INFO] Repaired 1.000000 armor, Current armor: 44.599998
+[INFO] Took 10.000000 damage, Current health: 60.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 5.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Repaired 1.000000 armor, Current armor: 45.599998
+[INFO] Repaired 1.000000 armor, Current armor: 46.599998
+[INFO] Repaired 1.000000 armor, Current armor: 47.599998
+[INFO] Player attack started
+[INFO] Repaired 1.000000 armor, Current armor: 48.599998
+[INFO] Repaired 1.000000 armor, Current armor: 49.599998
+[INFO] Took 10.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 110.000000, Current armor: 0.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Player attack started
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Took 10.000000 damage, Current health: 40.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 0.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Player attack started
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Took 10.000000 damage, Current health: 30.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Player attack started
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Took 10.000000 damage, Current health: 20.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Repaired 1.000000 armor, Current armor: 50.000000
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Player attack started
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 38.799999
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Player attack missed: no enemy in range
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Boss AOE telegraph started
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Player attack started
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 45.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 35.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 27.599998
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 25.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 15.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 5.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 16.399998
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 110.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Healed 0.000000 amount, Current health: 100.000000
+[INFO] Repaired 25.000000 armor, Current armor: 41.399998
+[INFO] Health potion used. Left: 4
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 30.199997
+[INFO] Healed 0.000000 amount, Current health: 100.000000
+[INFO] Repaired 25.000000 armor, Current armor: 50.000000
+[INFO] Health potion used. Left: 3
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 38.799999
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 27.599998
+[INFO] Took 10.000000 damage, Current health: 70.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 60.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 16.399998
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 40.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Rage potion used. Left: 4
+[INFO] Boss AOE telegraph started
+[INFO] Rage potion refreshed. Left: 3
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 5.199998
+[INFO] Rage potion refreshed. Left: 2
+[INFO] Took 30.000000 damage, Current health: 10.000000, Current armor: 0.000000
+[INFO] Wave potion hit 1 enemies
+[INFO] Wave potion used. Left: 4
+[INFO] Took 11.200000 damage, Current health: 94.000000, Current armor: 0.000000
+[INFO] Took 30.000000 damage, Current health: 0.000000, Current armor: 0.000000
+[INFO] Wave potion hit 1 enemies
+[INFO] Wave potion used. Left: 3
+[INFO] Creeper_2 died
+[INFO] Rage potion refreshed. Left: 1
+[INFO] Rage potion refreshed. Left: 0
+[INFO] Boss AOE telegraph started
+[INFO] Rage potion expired
+[INFO] Game exiting
+[INFO] Program was started!
+[INFO] Player attack started
+[INFO] Player attack missed: no enemy in range
+[INFO] Player attack started
+[INFO] Player attack missed: no enemy in range
+[INFO] Player attack started
+[INFO] Player attack missed: no enemy in range
+[INFO] Game exiting
+[INFO] Program was started!
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 40.000000
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Boss AOE telegraph started
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Boss AOE telegraph started
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Boss AOE telegraph started
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Wave potion hit 0 enemies
+[INFO] Wave potion used. Left: 4
+[INFO] Wave potion hit 0 enemies
+[INFO] Wave potion used. Left: 3
+[INFO] Wave potion hit 0 enemies
+[INFO] Wave potion used. Left: 2
+[INFO] Wave potion hit 0 enemies
+[INFO] Wave potion used. Left: 1
+[INFO] Wave potion hit 0 enemies
+[INFO] Wave potion used. Left: 0
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Boss AOE telegraph started
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 30.000000
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 20.000000
+[INFO] Took 10.000000 damage, Current health: 70.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 60.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 10.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 0.000000
+[INFO] Boss AOE telegraph started
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Boss AOE telegraph started
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Boss AOE telegraph started
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move right
+[INFO] Boss AOE telegraph started
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Took 11.200000 damage, Current health: 68.800003, Current armor: 0.000000
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Player attack started
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 45.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 35.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 11.200000 damage, Current health: 57.600002, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 25.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 15.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Healed 25.000000 amount, Current health: 82.600006
+[INFO] Health potion used. Left: 4
+[INFO] Healed 17.399994 amount, Current health: 100.000000
+[INFO] Repaired 7.600006 armor, Current armor: 7.600006
+[INFO] Health potion used. Left: 3
+[INFO] Healed 0.000000 amount, Current health: 100.000000
+[INFO] Repaired 25.000000 armor, Current armor: 32.600006
+[INFO] Health potion used. Left: 2
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 21.400005
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 115.000000, Current armor: 5.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 110.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 11.200000 damage, Current health: 100.000000, Current armor: 10.200006
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Rage potion used. Left: 4
+[INFO] Player attack started
+[INFO] Boss AOE telegraph started
+[INFO] Took 11.200000 damage, Current health: 99.000008, Current armor: 0.000000
+[INFO] Took 15.000000 damage, Current health: 65.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Rage potion refreshed. Left: 3
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 35.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 11.200000 damage, Current health: 87.800011, Current armor: 0.000000
+[INFO] Took 15.000000 damage, Current health: 20.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 11.200000 damage, Current health: 76.600014, Current armor: 0.000000
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 5.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 0.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Creeper_0 died
+[INFO] Player attack started
+[INFO] Player attack missed: no enemy in range
+[INFO] Rage potion expired
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move backward
+[INFO] Took 10.000000 damage, Current health: 66.600014, Current armor: 0.000000
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Boss AOE telegraph started
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move right
+[INFO] Move right
+[INFO] Healed 1.000000 amount, Current health: 67.600014
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Healed 1.000000 amount, Current health: 68.600014
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Healed 1.000000 amount, Current health: 69.600014
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Healed 1.000000 amount, Current health: 70.600014
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Healed 1.000000 amount, Current health: 71.600014
+[INFO] Healed 1.000000 amount, Current health: 72.600014
+[INFO] Healed 1.000000 amount, Current health: 73.600014
+[INFO] Healed 1.000000 amount, Current health: 74.600014
+[INFO] Healed 1.000000 amount, Current health: 75.600014
+[INFO] Healed 1.000000 amount, Current health: 76.600014
+[INFO] Healed 1.000000 amount, Current health: 77.600014
+[INFO] Healed 1.000000 amount, Current health: 78.600014
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Healed 1.000000 amount, Current health: 79.600014
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Move right
+[INFO] Healed 1.000000 amount, Current health: 80.600014
+[INFO] Healed 1.000000 amount, Current health: 81.600014
+[INFO] Healed 1.000000 amount, Current health: 82.600014
+[INFO] Healed 1.000000 amount, Current health: 83.600014
+[INFO] Healed 1.000000 amount, Current health: 84.600014
+[INFO] Healed 1.000000 amount, Current health: 85.600014
+[INFO] Healed 1.000000 amount, Current health: 86.600014
+[INFO] Healed 1.000000 amount, Current health: 87.600014
+[INFO] Healed 1.000000 amount, Current health: 88.600014
+[INFO] Healed 1.000000 amount, Current health: 89.600014
+[INFO] Healed 1.000000 amount, Current health: 90.600014
+[INFO] Healed 1.000000 amount, Current health: 91.600014
+[INFO] Healed 1.000000 amount, Current health: 92.600014
+[INFO] Healed 1.000000 amount, Current health: 93.600014
+[INFO] Healed 1.000000 amount, Current health: 94.600014
+[INFO] Healed 1.000000 amount, Current health: 95.600014
+[INFO] Healed 1.000000 amount, Current health: 96.600014
+[INFO] Healed 1.000000 amount, Current health: 97.600014
+[INFO] Healed 1.000000 amount, Current health: 98.600014
+[INFO] Healed 1.000000 amount, Current health: 99.600014
+[INFO] Boss AOE telegraph started
+[INFO] Healed 1.000000 amount, Current health: 100.000000
+[INFO] Healed 1.000000 amount, Current health: 100.000000
+[INFO] Healed 1.000000 amount, Current health: 100.000000
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Took 15.000000 damage, Current health: 85.000000, Current armor: 0.000000
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move backward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move forward
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Move left
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 140.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 15.000000 damage, Current health: 70.000000, Current armor: 0.000000
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 130.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 150.000000, Current armor: 120.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 15.000000 damage, Current health: 55.000000, Current armor: 0.000000
+[INFO] Rage potion used. Left: 2
+[INFO] Rage potion refreshed. Left: 1
+[INFO] Healed 25.000000 amount, Current health: 80.000000
+[INFO] Health potion used. Left: 1
+[INFO] Took 15.000000 damage, Current health: 65.000000, Current armor: 0.000000
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 150.000000, Current armor: 105.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 150.000000, Current armor: 90.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 150.000000, Current armor: 75.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 15.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 150.000000, Current armor: 60.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 150.000000, Current armor: 45.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Boss AOE telegraph started
+[INFO] Took 15.000000 damage, Current health: 35.000000, Current armor: 0.000000
+[INFO] Took 15.000000 damage, Current health: 150.000000, Current armor: 30.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 150.000000, Current armor: 15.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Player attack started
+[INFO] Took 25.000000 damage, Current health: 10.000000, Current armor: 0.000000
+[INFO] Boss AOE hit the player
+[INFO] Took 15.000000 damage, Current health: 150.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Rage potion expired
+[INFO] Player attack started
+[INFO] Took 15.000000 damage, Current health: 0.000000, Current armor: 0.000000
+[INFO] Player lost life. Lives left: 2
+[INFO] Took 10.000000 damage, Current health: 40.000000, Current armor: 0.000000
+[INFO] Player attack hit 1 enemies
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 40.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 30.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 20.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 10.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 70.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 60.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Boss AOE telegraph started
+[INFO] Took 10.000000 damage, Current health: 40.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 30.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 20.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 10.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 0.000000, Current armor: 0.000000
+[INFO] Player lost life. Lives left: 1
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 40.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 30.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 20.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 10.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Boss AOE telegraph started
+[INFO] Took 10.000000 damage, Current health: 70.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 60.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 50.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 40.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 30.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 20.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 10.000000, Current armor: 0.000000
+[INFO] Player attack started
+[INFO] Took 10.000000 damage, Current health: 30.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Player attack hit 2 enemies
+[INFO] Took 10.000000 damage, Current health: 0.000000, Current armor: 0.000000
+[INFO] Player lost life. Lives left: 0
+[INFO] GAME OVER
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 40.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 30.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 20.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 10.000000
+[INFO] Took 10.000000 damage, Current health: 100.000000, Current armor: 0.000000
+[INFO] Boss AOE telegraph started
+[INFO] Took 10.000000 damage, Current health: 90.000000, Current armor: 0.000000
+[INFO] Took 10.000000 damage, Current health: 80.000000, Current armor: 0.000000
+[INFO] Game exiting

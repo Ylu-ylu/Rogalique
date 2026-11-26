@@ -1,6 +1,7 @@
 #include "pch.h"
 #include "ResourceSystem.h"
 #include "Logger.h"
+#include <utility>
 
 namespace XYZEngine
 {
@@ -17,11 +18,11 @@ void ResourceSystem::LoadTexture(const std::string &name, std::string sourcePath
         return;
     }
 
-    sf::Texture *newTexture = new sf::Texture();
+    auto newTexture = std::make_unique<sf::Texture>();
     if (newTexture->loadFromFile(sourcePath))
     {
         newTexture->setSmooth(isSmooth);
-        textures.emplace(name, newTexture);
+        textures.emplace(name, std::move(newTexture));
     }
     else
     {
@@ -30,19 +31,17 @@ void ResourceSystem::LoadTexture(const std::string &name, std::string sourcePath
 }
 const sf::Texture *ResourceSystem::GetTextureShared(const std::string &name) const
 {
-    return textures.find(name)->second;
+    const auto texture = textures.find(name);
+    return texture != textures.end() ? texture->second.get() : nullptr;
 }
-sf::Texture *ResourceSystem::GetTextureCopy(const std::string &name) const
+std::unique_ptr<sf::Texture> ResourceSystem::GetTextureCopy(const std::string &name) const
 {
-    return new sf::Texture(*textures.find(name)->second);
+    const auto *texture = GetTextureShared(name);
+    return texture ? std::make_unique<sf::Texture>(*texture) : nullptr;
 }
 void ResourceSystem::DeleteSharedTexture(const std::string &name)
 {
-    auto texturePair = textures.find(name);
-
-    sf::Texture *deletingTexure = texturePair->second;
-    textures.erase(texturePair);
-    delete deletingTexure;
+    textures.erase(name);
 }
 
 void ResourceSystem::LoadTextureMap(const std::string &name, std::string sourcePath, sf::Vector2u elementPixelSize, int totalElements, bool isSmooth)
@@ -55,7 +54,7 @@ void ResourceSystem::LoadTextureMap(const std::string &name, std::string sourceP
     sf::Texture textureMap;
     if (textureMap.loadFromFile(sourcePath))
     {
-        std::vector<sf::Texture *> textureMapElements;
+        std::vector<std::unique_ptr<sf::Texture>> textureMapElements;
 
         auto textureSize = textureMap.getSize();
         int loadedElements = 0;
@@ -74,15 +73,11 @@ void ResourceSystem::LoadTextureMap(const std::string &name, std::string sourceP
                     break;
                 }
 
-                sf::Texture *newTextureMapElement = new sf::Texture();
+                auto newTextureMapElement = std::make_unique<sf::Texture>();
                 if (newTextureMapElement->loadFromFile(sourcePath, sf::IntRect(x, y, elementPixelSize.x, elementPixelSize.y)))
                 {
                     newTextureMapElement->setSmooth(isSmooth);
-                    textureMapElements.push_back(newTextureMapElement);
-                }
-                else
-                {
-                    delete newTextureMapElement;
+                    textureMapElements.push_back(std::move(newTextureMapElement));
                 }
                 loadedElements++;
             }
@@ -99,35 +94,25 @@ const sf::Texture *ResourceSystem::GetTextureMapElementShared(const std::string 
 {
     auto textureMap = textureMaps.find(name);
     if (textureMap == textureMaps.end())
-        return nullptr; // or handle error
-    auto &textures = textureMap->second;
-    if (elementIndex < 0 || elementIndex >= textures.size())
-        return nullptr; // or handle error
-    return textures[elementIndex];
+        return nullptr;
+    const auto &elements = textureMap->second;
+    if (elementIndex < 0 || static_cast<std::size_t>(elementIndex) >= elements.size())
+        return nullptr;
+    return elements[elementIndex].get();
 }
-sf::Texture *ResourceSystem::GetTextureMapElementCopy(const std::string &name, int elementIndex) const
+std::unique_ptr<sf::Texture> ResourceSystem::GetTextureMapElementCopy(const std::string &name, int elementIndex) const
 {
-    auto textureMap = textureMaps.find(name);
-    auto textures = textureMap->second;
-    return new sf::Texture(*textures[elementIndex]);
+    const auto *texture = GetTextureMapElementShared(name, elementIndex);
+    return texture ? std::make_unique<sf::Texture>(*texture) : nullptr;
 }
 int ResourceSystem::GetTextureMapElementsCount(const std::string &name) const
 {
-    auto textureMap = textureMaps.find(name);
-    auto textures = textureMap->second;
-    return static_cast<int>(textures.size());
+    const auto textureMap = textureMaps.find(name);
+    return textureMap != textureMaps.end() ? static_cast<int>(textureMap->second.size()) : 0;
 }
 void ResourceSystem::DeleteSharedTextureMap(const std::string &name)
 {
-    auto textureMap = textureMaps.find(name);
-    auto deletingTextures = textureMap->second;
-
-    for (int i = 0; i < deletingTextures.size(); i++)
-    {
-        delete deletingTextures[i];
-    }
-
-    textureMaps.erase(textureMap);
+    textureMaps.erase(name);
 }
 
 // Add Music
@@ -138,10 +123,10 @@ void ResourceSystem::LoadSound(const std::string &name, std::string sourcePath)
         return;
     }
 
-    sf::SoundBuffer *newSoundBuffer = new sf::SoundBuffer();
+    auto newSoundBuffer = std::make_unique<sf::SoundBuffer>();
     if (newSoundBuffer->loadFromFile(sourcePath))
     {
-        sounds.emplace(name, newSoundBuffer);
+        sounds.emplace(name, std::move(newSoundBuffer));
     }
     else
     {
@@ -151,54 +136,19 @@ void ResourceSystem::LoadSound(const std::string &name, std::string sourcePath)
 
 const sf::SoundBuffer *ResourceSystem::GetSound(const std::string &name) const
 {
-    auto it = sounds.find(name);
-    if (it != sounds.end())
-        return it->second;
-    return nullptr;
+    const auto sound = sounds.find(name);
+    return sound != sounds.end() ? sound->second.get() : nullptr;
 }
 
 void ResourceSystem::DeleteSound(const std::string &name)
 {
-    auto soundPair = sounds.find(name);
-    if (soundPair != sounds.end())
-    {
-        delete soundPair->second;
-        sounds.erase(soundPair);
-    }
+    sounds.erase(name);
 }
 
 void ResourceSystem::Clear()
 {
-    DeleteAllTextures();
-    DeleteAllTextureMaps();
-}
-
-void ResourceSystem::DeleteAllTextures()
-{
-    std::vector<std::string> keysToDelete;
-
-    for (const auto &texturePair : textures)
-    {
-        keysToDelete.push_back(texturePair.first);
-    }
-
-    for (const auto &key : keysToDelete)
-    {
-        DeleteSharedTexture(key);
-    }
-}
-void ResourceSystem::DeleteAllTextureMaps()
-{
-    std::vector<std::string> keysToDelete;
-
-    for (const auto &textureMapPair : textureMaps)
-    {
-        keysToDelete.push_back(textureMapPair.first);
-    }
-
-    for (const auto &key : keysToDelete)
-    {
-        DeleteSharedTextureMap(key);
-    }
+    sounds.clear();
+    textureMaps.clear();
+    textures.clear();
 }
 } // namespace XYZEngine

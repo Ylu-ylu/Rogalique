@@ -3,6 +3,7 @@
 #include "GameObject.h"
 #include "PhysicsSystem.h"
 #include <functional>
+#include <memory>
 
 namespace XYZEngine
 {
@@ -25,21 +26,18 @@ class GameWorld
     void Print() const;
 
   private:
-    GameWorld()
-    {
-    }
-    ~GameWorld()
-    {
-    }
+    GameWorld();
+    ~GameWorld() = default;
 
     GameWorld(GameWorld const &) = delete;
     GameWorld &operator=(GameWorld const &) = delete;
 
+    PhysicsSystem &physics;
     float fixedCounter = 0.f;
 
-    std::vector<GameObject *> gameObjects = {};
     std::vector<GameObject *> markedToDestroyGameObjects = {};
     std::vector<std::function<void()>> lateActions = {};
+    std::vector<std::unique_ptr<GameObject>> gameObjects;
 
     void DestroyGameObjectImmediate(GameObject *gameObject);
 };

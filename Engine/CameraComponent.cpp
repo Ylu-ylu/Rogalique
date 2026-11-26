@@ -4,14 +4,9 @@
 
 namespace XYZEngine
 {
-CameraComponent::CameraComponent(GameObject *gameObject) : Component(gameObject)
+CameraComponent::CameraComponent(GameObject *gameObject)
+    : Component(gameObject), transform(gameObject->GetComponent<TransformComponent>()), view(std::make_unique<sf::View>(sf::FloatRect(0, 0, 800, -600)))
 {
-    view = new sf::View(sf::FloatRect(0, 0, 800, -600));
-    transform = gameObject->GetComponent<TransformComponent>();
-}
-CameraComponent::~CameraComponent()
-{
-    delete view;
 }
 
 void CameraComponent::Update(float deltaTime)

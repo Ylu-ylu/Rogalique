@@ -6,19 +6,10 @@
 
 namespace XYZEngine
 {
-SpriteRendererComponent::SpriteRendererComponent(GameObject *gameObject) : Component(gameObject)
+SpriteRendererComponent::SpriteRendererComponent(GameObject *gameObject)
+    : Component(gameObject), scale{1, -1}, sprite(std::make_unique<sf::Sprite>()), transform(gameObject->GetComponent<TransformComponent>())
 {
-    sprite = new sf::Sprite();
-    scale = {1, -1};
     sprite->setScale({1, -1});
-    transform = gameObject->GetComponent<TransformComponent>();
-}
-SpriteRendererComponent::~SpriteRendererComponent()
-{
-    if (sprite != nullptr)
-    {
-        delete sprite;
-    }
 }
 
 void SpriteRendererComponent::Update(float deltaTime)
@@ -39,7 +30,7 @@ void SpriteRendererComponent::Render()
 
 const sf::Sprite *SpriteRendererComponent::GetSprite() const
 {
-    return sprite;
+    return sprite.get();
 }
 void SpriteRendererComponent::SetTexture(const sf::Texture &newTexture)
 {

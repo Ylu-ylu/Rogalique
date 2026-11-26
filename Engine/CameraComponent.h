@@ -1,6 +1,7 @@
 #pragma once
 
 #include <SFML/Graphics/RenderWindow.hpp>
+#include <memory>
 #include "TransformComponent.h"
 
 namespace XYZEngine
@@ -9,7 +10,7 @@ class CameraComponent : public Component
 {
   public:
     CameraComponent(GameObject *gameObject);
-    ~CameraComponent();
+    ~CameraComponent() override = default;
 
     void Update(float deltaTime) override;
     void Render() override;
@@ -22,6 +23,6 @@ class CameraComponent : public Component
   private:
     TransformComponent *transform;
     sf::RenderWindow *window;
-    sf::View *view;
+    std::unique_ptr<sf::View> view;
 };
 } // namespace XYZEngine

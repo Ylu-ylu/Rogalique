@@ -3,14 +3,12 @@
 
 namespace XYZEngine
 {
-AudioComponent::AudioComponent(GameObject *gameObject) : Component(gameObject)
+AudioComponent::AudioComponent(GameObject *gameObject) : Component(gameObject), sound(std::make_unique<sf::Sound>())
 {
-    sound = new sf::Sound();
 }
 AudioComponent::~AudioComponent()
 {
     sound->stop();
-    delete sound;
 }
 
 void AudioComponent::Update(float deltaTime)
@@ -28,7 +26,6 @@ void AudioComponent::SetAudio(const sf::SoundBuffer &audio)
 
 void AudioComponent::SetLoop(bool loop)
 {
-    // this->loop = loop;
     sound->setLoop(loop);
 }
 

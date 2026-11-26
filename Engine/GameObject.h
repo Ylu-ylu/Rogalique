@@ -3,7 +3,10 @@
 // #include "pch.h"
 #include "TransformComponent.h"
 #include <iostream>
-#include <assert.h>
+#include <algorithm>
+#include <memory>
+#include <type_traits>
+#include <utility>
 
 namespace XYZEngine
 {
@@ -23,15 +26,11 @@ class GameObject
     void Update(float deltaTime);
     void Render();
 
-    template <typename T> T *AddComponent()
+    template <typename T, typename... Args> T *AddComponent(Args &&...args)
     {
-        if constexpr (!std::is_base_of<Component, T>::value)
-        {
-            std::cout << "T must be derived from Component." << std::endl;
-            return nullptr;
-        }
+        static_assert(std::is_base_of_v<Component, T>, "T must be derived from Component");
 
-        if constexpr (std::is_same<T, TransformComponent>::value)
+        if constexpr (std::is_same_v<T, TransformComponent>)
         {
             if (GetComponent<TransformComponent>() != nullptr)
             {
@@ -40,39 +39,24 @@ class GameObject
             }
         }
 
-        T *newComponent = new T(this);
-        components.push_back(newComponent);
-
-        return newComponent;
-    }
-
-    template <typename T, typename... Args> T *AddComponent(Args &&...args)
-    {
-        if constexpr (!std::is_base_of<Component, T>::value)
-        {
-            std::cout << "T must be derived from Component." << std::endl;
-            return nullptr;
-        }
-
-        T *newComponent = new T(this, std::forward<Args>(args)...);
-        components.push_back(newComponent);
-
-        return newComponent;
+        auto newComponent = std::make_unique<T>(this, std::forward<Args>(args)...);
+        T *component = newComponent.get();
+        components.push_back(std::move(newComponent));
+        return component;
     }
 
     void RemoveComponent(Component *component)
     {
-        components.erase(std::remove_if(components.begin(), components.end(), [component](Component *obj) { return obj == component; }),
+        components.erase(std::remove_if(components.begin(), components.end(),
+                                        [component](const auto &owned) { return owned.get() == component; }),
                          components.end());
-        delete component;
-        std::cout << "Deleted component";
     }
 
     template <typename T> T *GetComponent() const
     {
         for (const auto &component : components)
         {
-            if (auto casted = dynamic_cast<T *>(component))
+            if (auto casted = dynamic_cast<T *>(component.get()))
             {
                 return casted;
             }
@@ -105,7 +89,7 @@ class GameObject
         std::vector<T *> result;
         for (const auto &component : components)
         {
-            if (auto casted = dynamic_cast<T *>(component))
+            if (auto casted = dynamic_cast<T *>(component.get()))
             {
                 result.push_back(casted);
             }
@@ -139,7 +123,7 @@ class GameObject
     std::string name;
 
     std::vector<GameObject *> children = {};
-    std::vector<Component *> components = {};
+    std::vector<std::unique_ptr<Component>> components;
 
     void AddChild(GameObject *child);
     void RemoveChild(GameObject *child);

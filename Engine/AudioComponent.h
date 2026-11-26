@@ -2,6 +2,7 @@
 
 #include <SFML/Audio/Sound.hpp>
 #include <SFML/Audio/SoundBuffer.hpp>
+#include <memory>
 #include "Component.h"
 
 namespace XYZEngine
@@ -10,7 +11,7 @@ class AudioComponent : public Component
 {
   public:
     AudioComponent(GameObject *gameObject);
-    ~AudioComponent();
+    ~AudioComponent() override;
 
     // from class Component
     void Update(float deltaTime) override;
@@ -27,9 +28,7 @@ class AudioComponent : public Component
     void Resume();
 
   private:
-    sf::Sound *sound;
-    // sf::SoundBuffer* soundBuffer;
-    bool loop;
+    std::unique_ptr<sf::Sound> sound;
 };
 
 } // namespace XYZEngine

@@ -1,5 +1,6 @@
 #include "pch.h"
 #include "SpriteColliderComponent.h"
+#include <stdexcept>
 
 namespace XYZEngine
 {
@@ -8,12 +9,10 @@ SpriteColliderComponent::SpriteColliderComponent(GameObject *gameObject) : Colli
     auto spriteRenderer = gameObject->GetComponent<SpriteRendererComponent>();
     if (spriteRenderer == nullptr)
     {
-        std::cout << "SpriteRenderer required to SpriteCollider." << std::endl;
-        gameObject->RemoveComponent(this);
-        return;
+        throw std::logic_error("SpriteColliderComponent requires a SpriteRendererComponent.");
     }
 
-    sprite = gameObject->GetComponent<SpriteRendererComponent>()->GetSprite();
+    sprite = spriteRenderer->GetSprite();
 
     auto spriteBounds = sprite->getGlobalBounds();
     float boundsWidth = spriteBounds.width;
@@ -34,10 +33,6 @@ SpriteColliderComponent::SpriteColliderComponent(GameObject *gameObject) : Colli
 }
 SpriteColliderComponent::~SpriteColliderComponent()
 {
-    if (&bounds != nullptr)
-    {
-        std::destroy_at(&bounds);
-    }
     PhysicsSystem::Instance()->Unsubscribe(this);
 }
 
